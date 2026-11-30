@@ -1,0 +1,17 @@
+device:
+  global: 'cuda'
+msi_task:
+  datasets_dir: 'datasets/pancanAtlas/cleaned/msi'
+  pretrain_model_dir: 'results/fedavg/global'
+  labels_file: 'labels_msi.csv'
+  n_splits: 5
+  inner_val_ratio: 0.15
+  use_early_stopping: True
+  earlystopping: 5
+  epochs: 50
+  lr: 1.0e-3
+  weight_decay: 1.0e-3
+  dropout: 0.4
+  train_batch_size: 32
+  val_batch_size: 64
+  use_class_weight: false

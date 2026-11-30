@@ -1,0 +1,53 @@
+mode: fedavg
+device:
+  global: 'cuda'
+  client_0: 'cuda'
+  client_1: 'cuda'
+  client_2: 'cuda'
+  client_3: 'cuda'
+  client_4: 'cuda'
+  client_5: 'cuda'
+  client_6: 'cuda'
+  client_7: 'cuda'
+  client_8: 'cuda'
+  client_9: 'cuda'
+max_workers: 10
+pretrain_hypers:
+  epochs: 300
+  lr:
+    autoencoder: 0.0001
+  weight_decay:
+    autoencoder: 0.001
+  val_batch_size: 128
+  train_batch_size: 64
+  test_batch_size: 256
+  save_dir: results/pretrain/
+  drop_prob: 0.3
+  min_keep: 1
+fed_hypers:
+  n_clients: 10
+  n_rounds: 150
+  val_batch_size: 128
+  train_batch_size: 128
+  test_batch_size: 128
+  drop_prob: 0.3
+  min_keep: 1
+  epochs: 3
+  lr:
+    autoencoder: 0.0001
+  weight_decay:
+    autoencoder: 0.001
+  earlystopping: 10
+modal_config:
+  CNV: 27146
+  Methylation: 22601
+  miRNA: 743
+  mRNA: 20531
+  Mutation: 19687
+omics:
+  gex: 0
+  methy: 1
+  mut: 2
+  cna: 3
+  mirna: 4
+omics_type: [CNV, Methylation, miRNA, mRNA, Mutation]

@@ -1,0 +1,13 @@
+brca_task:
+  epochs: 60
+  lr: 1.0e-3
+  weight_decay: 0.0001
+  datasets_dir: datasets/pancanAtlas/cleaned/brca_subtype
+  pretrain_model_dir: results/fedavg/global/
+  earlystopping: 8
+  label_map_file: datasets/pancanAtlas/cleaned/brca_subtype/subtype_label_mapping.csv
+  train_batch_size: 64
+  val_batch_size: 32
+  target_col: 'PAM50_status'
+device:
+  global: 'cuda'

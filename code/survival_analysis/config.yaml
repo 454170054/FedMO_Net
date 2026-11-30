@@ -1,0 +1,12 @@
+device:
+  global: 'cuda'
+tcga_survival:
+  datasets_dir: datasets/pancanAtlas/cleaned/aligned
+  pretrain_model_dir: results/fedavg/global
+  cancer_type_file: clinical_aligned.csv
+  epochs: 60
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  earlystopping: 7
+  train_batch_size: 32
+  val_batch_size: 64

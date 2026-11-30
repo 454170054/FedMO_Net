@@ -1,0 +1,22 @@
+device:
+  global: 'cuda'
+modal_config:
+  CNV: 27146
+  Methylation: 22601
+  miRNA: 743
+  mRNA: 20531
+  Mutation: 19687
+subtype_task:
+  epochs: 50
+  lr: 0.001
+  train_batch_size: 256
+  val_batch_size: 128
+  datasets_dir: datasets/pancanAtlas/cleaned/aligned
+  pretrain_model_dir: results/fedavg/global
+  earlystopping: 10
+cptac_cancer_type:
+  datasets_dir: datasets/pancanAtlas/cleaned/cptac/merged
+  tcga_aligned_dir: datasets/pancanAtlas/cleaned/aligned/train
+  pretrain_model_dir: results/fedavg/global
+  val_batch_size: 64
+  zeroshot_out_dir: results/fedavg/

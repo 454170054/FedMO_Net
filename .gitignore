@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data and trained outputs (keep folder structure via .gitkeep)
+datasets/*
+!datasets/.gitkeep
+results/*
+!results/.gitkeep
+
+# Model weights & raw large data files
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.maf
+*.xlsx
